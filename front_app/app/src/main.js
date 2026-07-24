@@ -20,6 +20,7 @@ import EditDialog from './components/dialogs/generic/EditDialog.vue';
 import DeleteDialog from './components/dialogs/generic/DeleteDialog.vue';
 
 import BrandPicker from './components/form/BrandPicker.vue';
+import ProductPicker from './components/form/ProductPicker.vue';
 import ContentTemplate from './components/templates/ContentTemplate.vue';
 import ListTile from './components/core/ListTile.vue';
 
@@ -32,6 +33,7 @@ Vue.component('create-dialog', CreateDialog);
 Vue.component('edit-dialog', EditDialog);
 Vue.component('delete-dialog', DeleteDialog);
 Vue.component('brand-picker', BrandPicker);
+Vue.component('product-picker', ProductPicker);
 Vue.component('content-template', ContentTemplate);
 Vue.component('list-tile', ListTile);
 

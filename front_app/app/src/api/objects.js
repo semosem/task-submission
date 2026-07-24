@@ -9,6 +9,8 @@
 
 import Brand from '@/api/models/brand';
 import Product from '@/api/models/product';
+import Instance from '@/api/models/instance';
+import InstanceGroup from '@/api/models/grouping/instancegroup';
 
 // TODO: Import the remaining models once they are implemented:
 // import Instance from '@/api/models/instance';
@@ -19,6 +21,8 @@ import Product from '@/api/models/product';
 const objects = {
     'brand': Brand,
     'product': Product,
+    'instance': Instance,
+    'instance_group': InstanceGroup,
 
     // TODO: Register the remaining models here:
     // 'instance': Instance,

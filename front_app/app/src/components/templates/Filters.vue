@@ -10,7 +10,7 @@
             <!-- Product picker filter -->
             <template v-else-if="searchTypes[key] == 'product_single'">
                 <v-flex xs12 sm6 md4 lg2 style="padding: 0px 10px" :key="key">
-                    <brand-picker v-model="search[key]" :label="$t('product')"></brand-picker>
+                    <product-picker v-model="search[key]"></product-picker>
                     <!-- TODO (Candidate): Replace with a ProductPicker component -->
                 </v-flex>
             </template>

@@ -29,6 +29,7 @@
 <script>
 // TODO: Import Product model
 // import Product from '@/api/models/product';
+import Product from '@/api/models/product';
 
 export default {
     name: 'productpicker',
@@ -45,6 +46,27 @@ export default {
         // TODO: Implement getItems — fetch products via Product.search()
         getItems: function () {
             // Follow the pattern from BrandPicker.vue
+            let inputInResults = false;
+            let filters = { name: this.search };
+
+            Product.search(filters, 1).then((response) => {
+                this.items = [];
+                let content = response.entries;
+                for (let i in content) {
+                    let entry = { title: content[i].name, value: content[i].public_id };
+                    this.items.push(entry);
+                    if (entry.value == this.input) {
+                        inputInResults = true;
+                    }
+                }
+
+                // If the selected value isn't in search results, fetch it directly
+                if (!inputInResults && this.input != null) {
+                    Product.getID(this.input).then((response) => {
+                        this.items.push({ title: response.name, value: response.public_id });
+                    });
+                }
+            });
         },
     },
     watch: {
@@ -56,6 +78,12 @@ export default {
         },
         value: function (val) {
             this.input = val;
+            if (val != null) {
+                let inputInResults = this.items.some(item => item.value == this.input);
+                if (!inputInResults) {
+                    this.getItems();
+                }
+            }
         },
         input: function (val) {
             this.$emit('input', val);
