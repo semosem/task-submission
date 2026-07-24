@@ -118,7 +118,7 @@ export default {
         getProductInstanceGroups: function () {
             if (!InstanceGroup) return;
             this.groupsLoading = true;
-            InstanceGroup.search({ product_id: this.$props.id }, this.groupsPage).then((response) => {
+            InstanceGroup.search({ product: this.$props.id }, this.groupsPage).then((response) => {
                 this.groups = response.entries;
                 this.groupsPageCount = response.maxPages;
                 this.groupsLoading = false;
