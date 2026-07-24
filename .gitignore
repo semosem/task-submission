@@ -1,0 +1,3 @@
+*.pyc
+front_app/app/node_modules/
+front_app/app/dist/

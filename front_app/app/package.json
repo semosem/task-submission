@@ -1,0 +1,35 @@
+{
+  "name": "interview-app",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "serve": "vue-cli-service serve",
+    "build": "vue-cli-service build",
+    "lint": "vue-cli-service lint"
+  },
+  "dependencies": {
+    "axios": "^1.11.0",
+    "core-js": "^2.6.11",
+    "vue": "^2.7.16",
+    "vue-bus": "^1.2.1",
+    "vue-cookies": "^1.7.0",
+    "vue-i18n": "^8.28.2",
+    "vue-router": "^3.6.4",
+    "vuetify": "^1.5.24",
+    "vuex": "^3.6.2"
+  },
+  "devDependencies": {
+    "@kazupon/vue-i18n-loader": "^0.3.0",
+    "@vue/cli-plugin-babel": "^3.12.1",
+    "@vue/cli-plugin-eslint": "^3.12.1",
+    "@vue/cli-service": "^3.12.1",
+    "babel-eslint": "^10.1.0",
+    "eslint-plugin-vue": "^7.6.0",
+    "stylus": "github:stylus/stylus#0.54.8",
+    "stylus-loader": "^3.0.1",
+    "vue-cli-plugin-i18n": "^0.5.2",
+    "vue-cli-plugin-vuetify": "^0.5.0",
+    "vue-template-compiler": "^2.7.16",
+    "vuetify-loader": "^1.4.3"
+  }
+}
