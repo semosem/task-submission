@@ -19,3 +19,7 @@ Refer to the TASKS.md in the front_app folder for further elaboration.
 The task intentionally has a lot of functionality to implement, so leaving parts of the functionality out is acceptable. Please work to a degree of effort that you deem acceptable.
 
 The use of AI is completely fine. Just make sure it reflects your attention to detail and standards.
+
+## Submission Guide
+
+See [ARTWORK_TRAINING_SUBMISSION.md](ARTWORK_TRAINING_SUBMISSION.md) for the demo walkthrough, design decisions, quality checks, and intentionally limited functionality.

@@ -33,6 +33,8 @@
     "save": "Save",
     "close": "Close",
     "cancel": "Cancel",
+    "back": "Back",
+    "continue": "Continue",
     "delete": "Delete",
     "disable": "Disable",
     "refresh": "Refresh",
@@ -49,6 +51,119 @@
     "create-instance": "Create Instance",
     "create-instance-group": "Create Instance Group",
     "create-scan-group": "Create Scan Group",
+    "artwork-training": {
+        "title": "Train Artwork",
+        "steps": {
+            "setup": {
+                "title": "Setup",
+                "caption": "Choose product and upload packaging PDF"
+            },
+            "targets": {
+                "title": "Surfaces",
+                "caption": "Find front, back, side, and Braille areas"
+            },
+            "review": {
+                "title": "Review",
+                "caption": "Adjust and confirm verification surfaces"
+            },
+            "masks": {
+                "title": "Masks",
+                "caption": "Exclude lot, expiry, barcode, and batch data"
+            },
+            "layers": {
+                "title": "Confirm",
+                "caption": "Review selected surfaces and masks"
+            }
+        },
+        "status": {
+            "ready": "Ready",
+            "required": "Required",
+            "page-loaded": "page loaded.",
+            "pages-loaded": "pages loaded.",
+            "target-selected": "target selected.",
+            "targets-selected": "targets selected.",
+            "reviewed": "Reviewed"
+        },
+        "actions": {
+            "select-pdf": "Select PDF",
+            "change-pdf": "Change",
+            "clear-target-masks": "Clear masks",
+            "detect": "Detect",
+            "mark-reviewed": "Mark reviewed"
+        },
+        "labels": {
+            "page": "Page",
+            "mask": "mask",
+            "masks": "masks",
+            "detected": "Detected",
+            "surface": "Surface",
+            "surface-role": "Surface role",
+            "surface-name": "Surface name",
+            "surface-to-mask": "Masking surface",
+            "mask-name": "Mask",
+            "source-file": "Source file",
+            "verification-surfaces": "Verification surfaces",
+            "variable-data-masks": "Variable-data masks"
+        },
+        "detection-layers": {
+            "guides": "Guides",
+            "graphics": "Graphics",
+            "braille": "Braille",
+            "barcodes": "Bar codes"
+        },
+        "surface-roles": {
+            "front": "Front",
+            "back": "Back",
+            "side": "Side",
+            "braille": "Braille",
+            "other": "Other"
+        },
+        "layers": {
+            "title": "Layers included in training",
+            "help": "Choose which artwork layers should contribute to the final verification reference.",
+            "required": "Select at least one layer before creating the training group."
+        },
+        "tools": {
+            "target": "Target",
+            "mask": "Mask",
+            "pan": "Pan"
+        },
+        "help": {
+            "setup": "Add a product, training name, and artwork PDF to continue.",
+            "edit-masks": "Drag on the selected surface to exclude variable data.",
+            "no-masks": "No masks yet",
+            "select-target-for-mask": "Select a target, then draw masks over stickers or variable data.",
+            "complete-setup": "Complete Setup to continue.",
+            "missing-product": "Select a product to continue.",
+            "missing-name": "Add a training name to continue.",
+            "missing-product-and-name": "Select a product and add a training name to continue.",
+            "no-targets": "No surfaces yet",
+            "no-targets-help": "Use Detect for a starting point, or drag on the artwork with Target."
+        },
+        "pdf": {
+            "opening": "Opening artwork PDF",
+            "preview-error": "The browser could not preview this file.",
+            "drag-drop": "Drag & drop",
+            "or": "or",
+            "browse": "Browse",
+            "upload-caption": "Upload a PDF artwork file",
+            "type-error": "Please select a PDF file.",
+            "open-error": "The selected PDF could not be opened",
+            "fallback-warning": "PDF.js preview was not available, so the browser PDF preview is being used. Detection will use the default target until the PDF can be rendered.",
+            "read-error": "The selected PDF file could not be read.",
+            "render-error": "The PDF page could not be rendered",
+            "page-load-error": "The PDF page could not be loaded",
+            "unknown-error": "Unknown error"
+        },
+        "surfaces": {
+            "artwork-area": "Artwork area"
+        },
+        "submit": {
+            "default-description": "Artwork training draft with",
+            "verification-targets": "verification target(s)",
+            "error": "The artwork training group could not be created. Review the details and try again."
+        }
+    },
     "delete-tip": "Are you sure you want to delete this item?",
     "delete-tip-desc": "This action cannot be undone.",
     "disable-tip": "Are you sure you want to disable this item?",

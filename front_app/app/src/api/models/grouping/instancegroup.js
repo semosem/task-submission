@@ -76,12 +76,25 @@ function searchFields() {
     };
 }
 
+function createArtworkTraining(training) {
+    let { instance_group, artwork, verification_surfaces } = training;
+
+    return Services.create(type, {
+        name: instance_group.name,
+        description: instance_group.description,
+        product_id: instance_group.product_id,
+        artwork,
+        verification_surfaces
+    });
+}
+
 const instanceGroup = new Services.Model(type, getList, getID);
 
 instanceGroup.name = 'instance-groups';
 instanceGroup.search = search;
 instanceGroup.searchFields = searchFields;
 instanceGroup.parseFieldValues = parseFieldValues;
+instanceGroup.createArtworkTraining = createArtworkTraining;
 instanceGroup.canSearch = true;
 instanceGroup.canPaginate = true;
 

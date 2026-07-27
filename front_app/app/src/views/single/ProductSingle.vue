@@ -22,6 +22,13 @@
                             :id="id"
                             :backondelete="true"
                         ></delete-dialog>
+                        <a-btn
+                            v-if="$store.getters.hasRole($roles.organization_admin, $roles.instance_write)"
+                            color="primary"
+                            icon="wallpaper"
+                            :message="$t('artwork-training.title')"
+                            :onclick="openArtworkTraining"
+                        ></a-btn>
                     </template>
                     <template v-slot:list-objects>
                         <list-tile :header="$t('description')" :content="product ? product.description : ''" :allowgrow="true" />
@@ -126,6 +133,9 @@ export default {
         },
         refreshContent: function () {
             this.getProduct();
+        },
+        openArtworkTraining: function () {
+            this.$router.push({ name: 'artwork-training.title', query: { product: this.$props.id } });
         },
     },
     watch: {

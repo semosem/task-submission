@@ -94,6 +94,15 @@ const router = new Router({
                 allowedRoles: [roles.admin, roles.organization_read_only, roles.instance_read]
             }
         },
+        {
+            path: '/instance-groups/train',
+            name: 'artwork-training.title',
+            component: () => import('./views/ArtworkTraining.vue'),
+            meta: {
+                authRequired: true,
+                allowedRoles: [roles.admin, roles.organization_admin, roles.instance_write]
+            }
+        },
         // ====================
         // Instance routes
         // ====================
